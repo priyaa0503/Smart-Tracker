@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Daily Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="dashboard">
+    <h1>📊 Smart Productivity Tracker</h1>
+    <p class="tagline">Track • Focus • Improve</p>
+
+    
+    <div class="stats">
+        <div>✅ Completed: <span id="doneCount">0</span></div>
+        <div>⏳ Pending: <span id="pendingCount">0</span></div>
+    </div>
+
+    <div class="task-input">
+        <input type="text" id="taskName" placeholder="Enter task name">
+        <input type="time" id="taskTime">
+        <button onclick="addTask()">Add Task</button>
+    </div>
+
+    <div class="content">
+        <ul id="taskList"></ul>
+
+        <div class="chart-box">
+            <canvas id="progressChart"></canvas>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
